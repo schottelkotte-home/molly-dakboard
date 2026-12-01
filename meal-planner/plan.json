@@ -2,32 +2,32 @@
   "start": "Saturday",
   "meals": {
     "Monday": {
-      "lunch": "Indian",
-      "dinner": "Gorton’s & Broccoli"
+      "lunch": "",
+      "dinner": "Shrimp & grits\n(Tacos)"
     },
     "Tuesday": {
       "lunch": "",
-      "dinner": "Ball Party"
+      "dinner": "Chicken & rice casserole"
     },
     "Wednesday": {
       "lunch": "",
-      "dinner": "Quesadilla"
+      "dinner": "Chicken and rice casserole"
     },
     "Thursday": {
       "lunch": "",
-      "dinner": "Thanksgiving"
+      "dinner": "Chicken sausage and onion rings"
     },
     "Friday": {
       "lunch": "",
-      "dinner": "Leftovers"
+      "dinner": "Pizza"
     },
     "Saturday": {
       "lunch": "",
-      "dinner": "Volcano & Nuggs"
+      "dinner": "Louisville\n(Quesadilla)"
     },
     "Sunday": {
-      "lunch": "Indian",
-      "dinner": "Grilled BBQ Chicken"
+      "lunch": "",
+      "dinner": "Peanut noodles"
     }
   },
   "breakfast": {
