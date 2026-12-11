@@ -3,35 +3,35 @@
   "meals": {
     "Monday": {
       "lunch": "",
-      "dinner": "Shrimp & grits\n(Tacos)"
+      "dinner": "out/in"
     },
     "Tuesday": {
       "lunch": "",
-      "dinner": "Chicken & rice casserole"
+      "dinner": "Sausage orzo"
     },
     "Wednesday": {
       "lunch": "",
-      "dinner": "Chicken and rice casserole"
+      "dinner": "Sausage orzo"
     },
     "Thursday": {
       "lunch": "",
-      "dinner": "Chicken sausage and onion rings"
+      "dinner": "Date night"
     },
     "Friday": {
       "lunch": "",
-      "dinner": "Pizza"
+      "dinner": "Christmas sandwich"
     },
     "Saturday": {
       "lunch": "",
-      "dinner": "Louisville\n(Quesadilla)"
+      "dinner": "Pollo à la Pina"
     },
     "Sunday": {
       "lunch": "",
-      "dinner": "Peanut noodles"
+      "dinner": "Pollo à la Pina"
     }
   },
   "breakfast": {
-    "Molly": "",
+    "Molly": "Cottage cheese and jam",
     "Rob": ""
   },
   "snack": {
