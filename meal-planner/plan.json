@@ -2,24 +2,24 @@
   "start": "Saturday",
   "meals": {
     "Monday": {
-      "lunch": "",
-      "dinner": "out/in"
+      "lunch": "City bbq turkey",
+      "dinner": "Christmas Sandwich"
     },
     "Tuesday": {
-      "lunch": "",
-      "dinner": "Sausage orzo"
+      "lunch": "City bbq turkey",
+      "dinner": "Pork chops\nSweet potato"
     },
     "Wednesday": {
-      "lunch": "",
-      "dinner": "Sausage orzo"
+      "lunch": "Sweet potato bacon\nblue cheese",
+      "dinner": "Pork chops"
     },
     "Thursday": {
-      "lunch": "",
-      "dinner": "Date night"
+      "lunch": "Sweet potato bacon\nblue cheese",
+      "dinner": "Christmas Eve\nTahini Carrots"
     },
     "Friday": {
-      "lunch": "",
-      "dinner": "Christmas sandwich"
+      "lunch": "Christmas Eve\nTahini Carrots",
+      "dinner": "Christmas Day\nSalad, potato"
     },
     "Saturday": {
       "lunch": "",
