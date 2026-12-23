@@ -1,0 +1,26 @@
+/* Nordic Watercolor — shared by the dashboard apps. */
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/DM-Sans.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: rgba(246, 241, 231, 1);
+  --ink: rgba(52, 61, 56, 1);
+  --muted: rgba(105, 113, 104, 1);
+  --line: rgba(221, 212, 197, 1);
+  --linen: rgba(234, 226, 211, 1);
+  --sage: rgba(113, 139, 112, 1);
+  --sage-ink: rgba(75, 103, 74, 1);
+  --sage-wash: rgba(223, 231, 219, 1);
+  --teal: rgba(82, 125, 131, 1);
+  --rust: rgba(185, 103, 70, 1);
+  --rust-ink: rgba(155, 77, 49, 1);
+  --ochre: rgba(177, 139, 66, 1);
+  --navy: rgba(52, 72, 91, 1);
+  --done: rgba(223, 219, 209, 1);
+  --font: "DM Sans", "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
