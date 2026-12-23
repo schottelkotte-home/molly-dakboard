@@ -17,11 +17,14 @@ body { color: var(--ink); font-family: var(--font); }
 .row + .row, .head { border-bottom: 0; }
 #mealRows .row + .row { border-top: 1px solid var(--line); }
 .cell { min-width: 0; padding: clamp(7px, 1.35vw, 16px) clamp(7px, 1.25vw, 14px); font-size: clamp(22px, 5vw, 56px); line-height: 1.17; white-space: pre-wrap; overflow-wrap: anywhere; }
-.head .title { grid-column: 1 / -1; color: var(--sage-ink); font-size: clamp(20px, 3.7vw, 42px); font-weight: 650; padding: 0 0 clamp(8px, 1.25vw, 16px); border-bottom: 1px solid var(--line); text-align: left; }
-.label { color: var(--sage-ink); font-size: clamp(15px, 3.35vw, 38px); font-weight: 650; display: flex; align-items: center; justify-content: flex-start; padding-left: 0; white-space: nowrap; overflow-wrap: normal; }
-.meal { min-height: clamp(49px, 8.2vw, 95px); font-weight: 550; cursor: pointer; user-select: none; -webkit-user-select: none; transition: background-color .12s ease, color .12s ease; display: flex; align-items: center; }
+.head .title { grid-column: 1 / -1; color: var(--sage-ink); font-size: clamp(23px, 5.25vw, 58px); line-height: 1.1; font-weight: 550; padding: 0 0 clamp(8px, 1.25vw, 16px); border-bottom: 1px solid var(--line); text-align: left; }
+.label { color: var(--sage-ink); font-size: clamp(17px, 4.1vw, 46px); font-weight: 500; display: flex; align-items: flex-start; justify-content: flex-start; padding-top: calc(clamp(7px, 1.35vw, 16px) + clamp(1px, .45vw, 5px)); padding-left: 0; white-space: nowrap; overflow-wrap: normal; }
+.meal { min-height: clamp(49px, 8.2vw, 95px); font-weight: 400; cursor: pointer; user-select: none; -webkit-user-select: none; transition: background-color .12s ease, color .12s ease; display: block; }
 .meal:empty { cursor: default; }
-.meal.done { background: var(--done); color: var(--muted); }
+.meal.done { background: var(--linen); color: var(--muted); }
+/* A completed meal softly highlights its whole row (cell tint is the fallback). */
+#mealRows .row:has(.meal.done) { background: var(--linen); border-radius: 4px; }
+#mealRows .row:has(.meal.done) .meal.done { background: transparent; }
 .empty-note, #syncStatus { color: var(--muted); }
 </style>
 
@@ -29,7 +32,7 @@ body { color: var(--ink); font-family: var(--font); }
 <body>
 <main class="board" aria-label="Meal planner DAKboard view"><div id="syncStatus" role="status" style="display:none;font-size:16px;margin:0 0 8px"></div>
   <section class="table">
-    <div class="row head"><div class="cell title">Meals for the Week</div></div>
+    <div class="row head"><div class="cell title">Meal plan</div></div>
     <div id="mealRows"></div>
   </section>
   
